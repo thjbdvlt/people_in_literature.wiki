@@ -1,1 +1,1 @@
-Welcome to the people_in_literature wiki!
+Ce dépôt présente un travail en cours (ou très bientôt en cours) de réalisation dans le cadre d'un enseignements à l'Université de Neuchâtel, dans lequel je m'intéresserai aux différents métiers liés à la littérature, comme l'indique le nom de ce dépôt.
